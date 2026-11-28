@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Safari | Deaf Safaris Tanzania</title>
+    <meta name="description" content="Book your Deaf-guided Tanzania safari or Kilimanjaro trek. Tell us your details, preferred package, and sign language preferences.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="booking-page">
+    <nav class="navbar scrolled solid-nav" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">DEAF SAFARIS</a>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#packages">Packages</a></li>
+                <li><a href="index.html#trekking">Trekking</a></li>
+                <li><a href="booking.html" class="btn btn-nav active-nav">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <div class="page-hero-overlay"></div>
+        <div class="container page-hero-content">
+            <a href="index.html" class="back-link">&larr; Back to Home</a>
+            <span class="eyebrow">Tailor-Made Accessible Travel</span>
+            <h1>Book Your Safari Adventure</h1>
+            <p>Complete the form below to start planning your Deaf-guided journey across Tanzania. No upfront payment required — we will craft a personalized itinerary for you.</p>
+        </div>
+    </header>
+
+    <main class="booking-main">
+        <div class="container booking-layout">
+            <!-- Left: Structured Booking Form -->
+            <div class="booking-form-card">
+                <form id="booking-form" novalidate>
+                    <!-- 01 Your Details -->
+                    <fieldset class="form-section" id="section-details">
+                        <legend class="section-legend">
+                            <span class="step-badge">01</span>
+                            <div>
+                                <h2>Your Details</h2>
+                                <p>Tell us who you are and how we can reach you.</p>
+                            </div>
+                        </legend>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="full-name">Full Name <span class="req">*</span></label>
+                                <input type="text" id="full-name" name="fullName" placeholder="e.g. Alex Morgan" required autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address <span class="req">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="e.g. alex@example.com" required autocomplete="email">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">WhatsApp / Phone Number <span class="req">*</span></label>
+                                <input type="tel" id="phone" name="phone" placeholder="e.g. +1 555 234 5678" required autocomplete="tel">
+                                <span class="field-hint">We welcome WhatsApp text &amp; sign language video calls.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="country">Country of Residence</label>
+                                <input type="text" id="country" name="country" placeholder="e.g. United States, UK, Germany" autocomplete="country-name">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- 02 Trip & Package Selection -->
+                    <fieldset class="form-section" id="section-trip">
+                        <legend class="section-legend">
+                            <span class="step-badge">02</span>
+                            <div>
+                                <h2>Trip &amp; Package Selection</h2>
+                                <p>Choose your safari itinerary, travel dates, and group size.</p>
+                            </div>
+                        </legend>
+
+                        <div class="form-group">
+                            <label for="package-select">Safari or Trekking Package <span class="req">*</span></label>
+                            <select id="package-select" name="package" required>
+                                <option value="">-- Select a package --</option>
+                                <optgroup label="Wildlife Safaris">
+                                    <option value="day-trips">Day Trips (Arusha / Tarangire / Ngorongoro / Lake Manyara)</option>
+                                    <option value="3-days-safari">3 Days Safari (Serengeti &amp; Ngorongoro Crater)</option>
+                                    <option value="5-days-safari">5 Days Safari (Tarangire, Serengeti &amp; Ngorongoro)</option>
+                                    <option value="7-days-safari">7 Days Safari (Northern Circuit Complete)</option>
+                                    <option value="10-days-safari">10 Days Safari (Grand Tanzania Explorer)</option>
+                                    <option value="12-days-safari">12 Days Safari (Ultimate Wildlife &amp; Culture)</option>
+                                </optgroup>
+                                <optgroup label="Mountain Trekking">
+                                    <option value="kilimanjaro">Mount Kilimanjaro Trek (5,895 m)</option>
+                                    <option value="mount-meru">Mount Meru Trek</option>
+                                </optgroup>
+                                <optgroup label="Custom Experience">
+                                    <option value="custom-safari">Tailor-Made / Custom Itinerary</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div class="form-row three-col">
+                            <div class="form-group">
+                                <label for="travel-date">Preferred Start Date <span class="req">*</span></label>
+                                <input type="date" id="travel-date" name="travelDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="adults">Adults <span class="req">*</span></label>
+                                <input type="number" id="adults" name="adults" min="1" max="20" value="2" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="children">Children (Under 12)</label>
+                                <input type="number" id="children" name="children" min="0" max="15" value="0">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Accommodation Style</label>
+                            <div class="radio-cards">
+                                <label class="radio-card">
+                                    <input type="radio" name="accommodation" value="Mid-Range Lodges & Tented Camps" checked>
+                                    <span class="radio-card-body">
+                                        <strong>Mid-Range</strong>
+                                        <small>Comfortable lodges &amp; scenic tented camps</small>
+                                    </span>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="accommodation" value="Luxury Lodges & Boutique Camps">
+                                    <span class="radio-card-body">
+                                        <strong>Luxury</strong>
+                                        <small>Hand-picked premium lodges &amp; private camps</small>
+                                    </span>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="accommodation" value="Classic Adventure Camping">
+                                    <span class="radio-card-body">
+                                        <strong>Adventure</strong>
+                                        <small>Authentic wilderness budget camping</small>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- 03 Communication & Accessibility -->
+                    <fieldset class="form-section" id="section-communication">
+                        <legend class="section-legend">
+                            <span class="step-badge">03</span>
+                            <div>
+                                <h2>Communication &amp; Accessibility</h2>
+                                <p>Help us match you with the best Deaf guide for your group.</p>
+                            </div>
+                        </legend>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="sign-language">Preferred Sign Language</label>
+                                <select id="sign-language" name="signLanguage">
+                                    <option value="International Sign (IS)">International Sign (IS)</option>
+                                    <option value="American Sign Language (ASL)">American Sign Language (ASL)</option>
+                                    <option value="British Sign Language (BSL)">British Sign Language (BSL)</option>
+                                    <option value="Tanzanian Sign Language (TSL)">Tanzanian Sign Language (TSL)</option>
+                                    <option value="Visual Cues / Written English">Visual Cues &amp; Written English</option>
+                                    <option value="Mixed Deaf & Hearing Group">Mixed Deaf &amp; Hearing Group</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-method">Preferred Reply Method</label>
+                                <select id="contact-method" name="contactMethod">
+                                    <option value="Email">Email</option>
+                                    <option value="WhatsApp Text">WhatsApp Text Message</option>
+                                    <option value="WhatsApp Video (Sign Language)">WhatsApp Video Call (Sign Language)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- 04 Special Requests -->
+                    <fieldset class="form-section" id="section-notes">
+                        <legend class="section-legend">
+                            <span class="step-badge">04</span>
+                            <div>
+                                <h2>Special Requests &amp; Notes</h2>
+                                <p>Share any dietary needs, wildlife wishes, or accessibility details.</p>
+                            </div>
+                        </legend>
+
+                        <div class="form-group">
+                            <label for="notes">Tell us more about your dream trip</label>
+                            <textarea id="notes" name="notes" rows="4" placeholder="e.g. Celebrating our anniversary, would love to see the Great Migration, vegetarian meals, or need wheelchair-accessible lodge rooms..."></textarea>
+                        </div>
+                    </fieldset>
+
+                    <div id="form-error" class="form-error" role="alert" hidden></div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-lg">Submit Booking Request</button>
+                        <p class="privacy-note">We reply within 24 hours. Your details are kept strictly private.</p>
+                    </div>
+                </form>
+
+                <!-- Confirmation View (shown after submit) -->
+                <div id="booking-confirmation" class="booking-confirmation" hidden>
+                    <div class="confirm-icon" aria-hidden="true">&#10003;</div>
+                    <h2>Booking Request Ready!</h2>
+                    <p class="confirm-subtitle">Thank you, <strong id="confirm-name"></strong>. Your safari inquiry has been prepared with reference <strong id="confirm-ref"></strong>.</p>
+
+                    <div class="confirm-details" id="confirm-details"></div>
+
+                    <p class="confirm-next-step">Send your request directly to our Arusha team via WhatsApp or Email for the fastest response:</p>
+                    <div class="confirm-actions">
+                        <a id="whatsapp-send-btn" href="#" target="_blank" rel="noopener" class="btn btn-primary">Send via WhatsApp</a>
+                        <a id="email-send-btn" href="#" class="btn btn-outline">Send via Email</a>
+                        <button type="button" id="edit-booking-btn" class="btn btn-ghost">Edit Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Live Summary & Trust Sidebar -->
+            <aside class="booking-sidebar">
+                <div class="summary-card">
+                    <h3>Your Trip Summary</h3>
+                    <dl class="summary-list">
+                        <div class="summary-item">
+                            <dt>Package</dt>
+                            <dd id="summary-package">Not selected yet</dd>
+                        </div>
+                        <div class="summary-item">
+                            <dt>Start Date</dt>
+                            <dd id="summary-date">Flexible</dd>
+                        </div>
+                        <div class="summary-item">
+                            <dt>Travelers</dt>
+                            <dd id="summary-travelers">2 Adults</dd>
+                        </div>
+                        <div class="summary-item">
+                            <dt>Stay Style</dt>
+                            <dd id="summary-stay">Mid-Range Lodges &amp; Tented Camps</dd>
+                        </div>
+                        <div class="summary-item">
+                            <dt>Communication</dt>
+                            <dd id="summary-language">International Sign (IS)</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <div class="trust-card">
+                    <h3>Why Travel With Us</h3>
+                    <ul class="trust-list">
+                        <li><span class="icon">&#10003;</span> Certified Deaf &amp; signing wildlife guides</li>
+                        <li><span class="icon">&#10003;</span> 100% tailor-made private &amp; group tours</li>
+                        <li><span class="icon">&#10003;</span> Direct visual &amp; WhatsApp support 24/7</li>
+                        <li><span class="icon">&#10003;</span> Responsible tourism supporting local communities</li>
+                    </ul>
+                </div>
+
+                <div class="direct-contact-card">
+                    <h4>Prefer Direct Contact?</h4>
+                    <p><strong>Office:</strong> Kaloleni, Arusha, Tanzania</p>
+                    <p><strong>WhatsApp:</strong> <a href="https://wa.me/255693442933" target="_blank" rel="noopener">+255 693 442 933</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:info@deafsafaris.co.tz">info@deafsafaris.co.tz</a></p>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h3>DEAF SAFARIS</h3>
+                <p>Where Adventure Speaks in Silence.</p>
+                <div class="socials">
+                    <a href="https://www.facebook.com/Jerne/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+                    <a href="https://www.instagram.com/deafsafaris.company/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p>Kaloleni, Arusha, Tanzania</p>
+                <p><a href="https://wa.me/255693442933" target="_blank" rel="noopener">+255 693 442 933</a></p>
+                <p><a href="mailto:info@deafsafaris.co.tz">info@deafsafaris.co.tz</a></p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#packages">Safari Packages</a></li>
+                    <li><a href="index.html#trekking">Mountain Trekking</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Deaf Safaris. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

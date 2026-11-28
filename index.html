@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deaf Safaris | Experience the Wild, Visually</title>
+    <meta name="description" content="Immersive and accessible wildlife adventures tailored for the Deaf and Hard-of-Hearing community. Guided by expert Deaf guides in Tanzania.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">DEAF SAFARIS</a>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#trekking">Trekking</a></li>
+                <li><a href="booking.html" class="btn btn-nav">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in-up">Where Adventure Speaks in Silence</h1>
+            <p class="fade-in-up delay-1">Experience the magic of Africa through the visual language of our expert Deaf guides.</p>
+            <a href="#packages" class="btn btn-primary fade-in-up delay-2">Explore Our Tours</a>
+        </div>
+    </header>
+
+    <section class="about" id="about">
+        <div class="container about-grid">
+            <div class="about-text slide-in-left">
+                <h2>Our Story &amp; Promise</h2>
+                <p>At <strong>Deaf Safaris</strong>, we believe that travel is not just about reaching a destination but about the journey itself. We are the first safari company dedicated to providing immersive and accessible wildlife adventures tailored for the Deaf and Hard-of-Hearing community.</p>
+                <p>With our expert guides fluent in sign language, we ensure that your journey through the heart of nature is engaging, inclusive, and unforgettable. From tracking elusive big cats to explaining the rich ecology of the savannah, every detail is communicated vividly.</p>
+                <ul class="features-list">
+                    <li><span class="icon">&#10003;</span> Expert Deaf Guides Fluent in Sign Language</li>
+                    <li><span class="icon">&#10003;</span> Hand-picked Accessible Lodges &amp; Camps</li>
+                    <li><span class="icon">&#10003;</span> Tailor-made Safaris for Families, Couples &amp; Groups</li>
+                </ul>
+            </div>
+            <div class="about-image slide-in-right">
+                <div class="image-wrapper">
+                    <img src="assets/deaf-guides.jpeg" alt="Deaf Safaris Guide in Tanzania" id="about-img" onerror="this.src='https://images.unsplash.com/photo-1547471080-7fc2caa62e56?q=80&w=2070&auto=format&fit=crop'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="packages" id="packages">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2>Safari Packages</h2>
+                <p>Unforgettable adventures across Tanzania's Northern Circuit, crafted for you.</p>
+            </div>
+            <div class="package-grid">
+                <!-- Day Trips -->
+                <div class="package-card fade-in-up delay-1">
+                    <div class="card-img">
+                        <img src="assets/tarangire-elephants.png" alt="Tarangire National Park Elephants" onerror="this.src='https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=2068&auto=format&fit=crop'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Day Trips</h3>
+                        <p class="locations">Tarangire, Ngorongoro, Arusha &amp; Lake Manyara</p>
+                        <p class="description">Each trip offers a full day of adventure, wildlife, and breathtaking landscapes before returning to Arusha in the evening.</p>
+                        <a href="booking.html?package=day-trips" class="btn btn-outline">Book This Trip</a>
+                    </div>
+                </div>
+
+                <!-- 3 Days -->
+                <div class="package-card fade-in-up delay-2">
+                    <div class="card-img">
+                        <img src="assets/serengeti-lion.png" alt="Serengeti Plains Lion" onerror="this.src='https://images.unsplash.com/photo-1534145974051-789a6bdcb24b?q=80&w=2070&auto=format&fit=crop'">
+                    </div>
+                    <div class="card-content">
+                        <h3>3 Days Safari</h3>
+                        <p class="locations">Serengeti &amp; Ngorongoro Crater</p>
+                        <p class="description">Spend two days exploring the legendary Serengeti, famous for its endless plains and big cats, then descend into the breathtaking Ngorongoro Crater.</p>
+                        <a href="booking.html?package=3-days-safari" class="btn btn-outline">Book This Trip</a>
+                    </div>
+                </div>
+
+                <!-- 5 Days -->
+                <div class="package-card fade-in-up delay-3">
+                    <div class="card-img">
+                        <img src="assets/ngorongoro-safari.jpg" alt="Ngorongoro Crater Safari" onerror="this.src='https://images.unsplash.com/photo-1614027164847-1b28cfe1df60?q=80&w=1986&auto=format&fit=crop'">
+                    </div>
+                    <div class="card-content">
+                        <h3>5 Days Safari</h3>
+                        <p class="locations">Tarangire, Serengeti &amp; Ngorongoro</p>
+                        <p class="description">Begin among Tarangire's giant baobabs and elephant herds, continue to the endless plains of the Serengeti, and conclude at Ngorongoro Crater.</p>
+                        <a href="booking.html?package=5-days-safari" class="btn btn-outline">Book This Trip</a>
+                    </div>
+                </div>
+
+                <!-- 7 Days -->
+                <div class="package-card fade-in-up delay-1">
+                    <div class="card-img">
+                        <img src="assets/manyara-lions.jpg" alt="Lake Manyara Tree-Climbing Lions" onerror="this.src='https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=2068&auto=format&fit=crop'">
+                    </div>
+                    <div class="card-content">
+                        <h3>7 Days Safari</h3>
+                        <p class="locations">Tarangire, Lake Manyara, Serengeti &amp; Ngorongoro</p>
+                        <p class="description">A complete 7-day adventure across the Northern Circuit with unmatched wildlife viewing, Big Five sightings, and stunning landscapes.</p>
+                        <a href="booking.html?package=7-days-safari" class="btn btn-outline">Book This Trip</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="trekking" id="trekking">
+        <div class="container trekking-grid">
+            <div class="trekking-image slide-in-left">
+                <img src="assets/deaf-experience.jpeg" alt="Deaf Safaris Mountain Trekking &amp; Adventure" onerror="this.src='https://images.unsplash.com/photo-1589553416260-f586c8f1514f?q=80&w=2069&auto=format&fit=crop'">
+            </div>
+            <div class="trekking-text slide-in-right">
+                <h2>Mountain Trekking</h2>
+                <p>Tackle Africa's highest peak, Mount Kilimanjaro (5,895 m), or Mount Meru with expert guides, comfortable camps, and a pace designed for safe acclimatization.</p>
+                <p>We offer specialized treks for Deaf climbers across the Lemosho, Machame, Marangu, Rongai, and Northern Circuit routes — ensuring all safety briefings, daily health checks, and route details are clearly communicated in sign language.</p>
+                <a href="booking.html?package=kilimanjaro" class="btn btn-primary">Plan Your Trek</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h3>DEAF SAFARIS</h3>
+                <p>Where Adventure Speaks in Silence.</p>
+                <div class="socials">
+                    <a href="https://www.facebook.com/Jerne/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+                    <a href="https://www.instagram.com/deafsafaris.company/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p>Kaloleni, Arusha, Tanzania</p>
+                <p><a href="https://wa.me/255693442933" target="_blank" rel="noopener">+255 693 442 933</a></p>
+                <p><a href="mailto:info@deafsafaris.co.tz">info@deafsafaris.co.tz</a></p>
+            </div>
+            <div class="footer-cta">
+                <h4>Ready for Your Safari?</h4>
+                <p>Choose your dates, preferred package, and sign language on our dedicated booking page.</p>
+                <a href="booking.html" class="btn btn-primary">Start Your Booking</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Deaf Safaris. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
